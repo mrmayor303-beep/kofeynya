@@ -1,0 +1,27 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/gameplay/cafe.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/ui/upgrade_menu.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/ui/settings_menu.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/ui/game_over.tscn" id="5"]
+[ext_resource type="Script" path="res://scripts/ui/main_menu.gd" id="6"]
+[ext_resource type="Script" path="res://scripts/ui/screen_filter.gd" id="7"]
+
+[node name="Main" type="Node"]
+
+[node name="Cafe" parent="." instance=ExtResource("1")]
+
+[node name="Hud" parent="." instance=ExtResource("2")]
+
+[node name="UpgradeMenu" parent="." instance=ExtResource("3")]
+
+[node name="SettingsMenu" parent="." instance=ExtResource("4")]
+
+[node name="GameOver" parent="." instance=ExtResource("5")]
+
+[node name="MainMenu" type="CanvasLayer" parent="."]
+script = ExtResource("6")
+
+[node name="ScreenFilter" type="CanvasLayer" parent="."]
+script = ExtResource("7")

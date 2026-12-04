@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PastryData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/pastry_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/pastry/croissant/croissant_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "croissant"
+display_name = "Круассан"
+price = 8
+icon = ExtResource("2")

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CustomerType" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/customer_type.gd" id="s"]
+[ext_resource type="Texture2D" path="res://assets/art/characters/portraits/intellectual_neutral.png" id="face_n"]
+[ext_resource type="Texture2D" path="res://assets/art/characters/portraits/intellectual_happy.png" id="face_h"]
+[ext_resource type="Texture2D" path="res://assets/art/characters/portraits/intellectual_angry.png" id="face_a"]
+
+[resource]
+script = ExtResource("s")
+id = "intellectual"
+display_name = "Интеллектуал"
+patience_mult = 0.8
+tip_mult = 2.0
+favorite_recipe = "espresso"
+favorite_chance = 0.5
+pastry_chance = 0.15
+ability = "critic"
+ability_name = "КРИТИК"
+face_neutral = ExtResource("face_n")
+face_happy = ExtResource("face_h")
+face_angry = ExtResource("face_a")
+size_scale = 0.98

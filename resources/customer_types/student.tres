@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CustomerType" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/customer_type.gd" id="s"]
+[ext_resource type="Texture2D" path="res://assets/art/characters/portraits/student_neutral.png" id="face_n"]
+[ext_resource type="Texture2D" path="res://assets/art/characters/portraits/student_happy.png" id="face_h"]
+[ext_resource type="Texture2D" path="res://assets/art/characters/portraits/student_angry.png" id="face_a"]
+
+[resource]
+script = ExtResource("s")
+id = "student"
+display_name = "Студент"
+patience_mult = 1.0
+tip_mult = 1.1
+favorite_recipe = "latte"
+favorite_chance = 0.45
+pastry_chance = 0.55
+ability = "sweet"
+ability_name = "СЛАДКОЕЖКА"
+face_neutral = ExtResource("face_n")
+face_happy = ExtResource("face_h")
+face_angry = ExtResource("face_a")
+size_scale = 0.95

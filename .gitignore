@@ -1,0 +1,15 @@
+.godot/
+*.tmp
+build/
+export/
+*.rpm
+*.apk
+*.zip
+*.aab
+*.keystore
+*.jks
+# локальные пути к SDK и ключам подписи — не для репозитория
+export_presets.cfg
+override.cfg
+.DS_Store
+Thumbs.db

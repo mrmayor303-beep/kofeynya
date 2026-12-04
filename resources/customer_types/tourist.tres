@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CustomerType" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/customer_type.gd" id="s"]
+[ext_resource type="Texture2D" path="res://assets/art/characters/portraits/tourist_neutral.png" id="face_n"]
+[ext_resource type="Texture2D" path="res://assets/art/characters/portraits/tourist_happy.png" id="face_h"]
+[ext_resource type="Texture2D" path="res://assets/art/characters/portraits/tourist_angry.png" id="face_a"]
+
+[resource]
+script = ExtResource("s")
+id = "tourist"
+display_name = "Турист"
+patience_mult = 0.9
+tip_mult = 1.5
+favorite_recipe = "americano"
+favorite_chance = 0.4
+pastry_chance = 0.35
+ability = "courier"
+ability_name = "ЩЕДРЫЙ"
+face_neutral = ExtResource("face_n")
+face_happy = ExtResource("face_h")
+face_angry = ExtResource("face_a")
+size_scale = 1.0

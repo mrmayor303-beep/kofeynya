@@ -1,0 +1,13 @@
+# Текст — с переносами строк LF; картинки, звуки и шрифт — двоичные файлы (без Git LFS:
+# все они маленькие, и так репозиторий целиком скачивается обычным «Download ZIP»).
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.svg text
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.ttf binary
+*.otf binary

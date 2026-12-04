@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DrinkRecipe" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/drink_recipe.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/drinks/raf/raf_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "raf"
+display_name = "Раф"
+ingredients = PackedStringArray("c", "m", "m", "s")
+price = 32
+patience_mult = 1.8
+icon = ExtResource("2")
+brew_mult = 1.4
+unlock_at = 25

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CustomerType" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/customer_type.gd" id="s"]
+[ext_resource type="Texture2D" path="res://assets/art/characters/portraits/freelancer_neutral.png" id="face_n"]
+[ext_resource type="Texture2D" path="res://assets/art/characters/portraits/freelancer_happy.png" id="face_h"]
+[ext_resource type="Texture2D" path="res://assets/art/characters/portraits/freelancer_angry.png" id="face_a"]
+
+[resource]
+script = ExtResource("s")
+id = "freelancer"
+display_name = "Фрилансер"
+patience_mult = 1.1
+tip_mult = 1.3
+favorite_recipe = "cappuccino"
+favorite_chance = 0.5
+pastry_chance = 0.3
+ability = "blogger"
+ability_name = "БЛОГЕР"
+face_neutral = ExtResource("face_n")
+face_happy = ExtResource("face_h")
+face_angry = ExtResource("face_a")
+size_scale = 0.9

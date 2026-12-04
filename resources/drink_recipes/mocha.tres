@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DrinkRecipe" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/drink_recipe.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/drinks/mocha/mocha_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "mocha"
+display_name = "Мокко"
+ingredients = PackedStringArray("c", "s", "m")
+price = 28
+patience_mult = 1.5
+icon = ExtResource("2")
+brew_mult = 1.2
+unlock_at = 15

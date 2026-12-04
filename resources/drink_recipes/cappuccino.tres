@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DrinkRecipe" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/drink_recipe.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/drinks/cappuccino/cappuccino_icon.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "cappuccino"
+display_name = "Капучино"
+ingredients = PackedStringArray("c", "m")
+price = 18
+patience_mult = 1.2
+icon = ExtResource("2")
+brew_mult = 1.0
+unlock_at = 2
